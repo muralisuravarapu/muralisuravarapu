@@ -11,7 +11,8 @@ Security professional with 11+ years of experience in enterprise network securit
 | Cloud security | Microsoft Azure, Entra ID, hybrid networking, network segmentation, private connectivity, Zero Trust |
 | Network security | FortiGate, Palo Alto Networks, Cisco, VPN, firewall policy management |
 | Application security | F5 BIG-IP, WAF, load balancing, TLS, API protection |
-| Security operations | Microsoft Sentinel, Defender for Cloud, Defender for Endpoint, Trend Micro, VMware Carbon Black, CrowdStrike (PoC exposure), vulnerability management |
+| Security operations | Microsoft Sentinel, Defender for Cloud, Defender for Endpoint, Trend Micro, VMware Carbon Black, CrowdStrike (PoC exposure) |
+| Vulnerability management & audit support | Rapid7 InsightVM; recurring internal workstation and server vulnerability assessments, reporting, remediation coordination with service owners, and audit evidence |
 | Hands-on development | Terraform, Ansible, Kubernetes, Docker, GitHub Actions, Python, SAST, SCA, DAST and container security |
 
 ## Portfolio roadmap
