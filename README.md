@@ -2,7 +2,7 @@
 
 **Security Engineer | Cloud Security | Network Security | Kubernetes Security | DevSecOps**
 
-Security professional with 10+ years of experience in enterprise network security, hybrid cloud security, application protection and security operations. I am expanding my hands-on capabilities in cloud-native security, DevSecOps and infrastructure automation with Terraform and Ansible.
+Security professional with 11+ years of experience in enterprise network security, hybrid cloud security, application protection and security operations. I am expanding my hands-on capabilities in cloud-native security, DevSecOps and infrastructure automation with Terraform and Ansible.
 
 ## Technical expertise
 
